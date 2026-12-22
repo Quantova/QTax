@@ -8,7 +8,7 @@ const qstamp = require('@quantovainc/qstamp');
 const RealDate = Date;
 const KEY = 'QUANTOVA_TEST_CLOCK_SHIFT_MS';
 if (!/^[0-9]+$/.test(process.env[KEY] || '')) {
-  process.env[KEY] = String(Math.max(0, (qstamp.NETWORKS.testnet.genesisTime + 30 * 86400) * 1000 - RealDate.now()));
+  process.env[KEY] = String(Math.max(0, (qstamp.NETWORKS.mainnet.genesisTime + 30 * 86400) * 1000 - RealDate.now()));
 }
 const SHIFT_MS = Number(process.env[KEY]);
 

@@ -96,7 +96,7 @@ export interface RefundOptions {
 export interface AnchorOptions {
   seed: Uint8Array;
   index: number;
-  network?: 'testnet';
+  network?: 'mainnet';
   rpc?: string | string[];
   client?: unknown;
   clients?: Array<string | unknown>;
@@ -111,7 +111,7 @@ export interface AnchorOptions {
 
 export interface VerifyOptions {
   type: EnvelopeType;
-  network: 'testnet' | 'custom';
+  network: 'mainnet' | 'custom';
   intakeKeys?: TrustedKey[];
   assessorKeys?: TrustedKey[];
   officerKeys?: TrustedKey[];

@@ -49,7 +49,7 @@ const { core } = createRequire(path.join(base, 'package.json'))('@quantovainc/qc
 const SEED = new Uint8Array(32).fill(7);
 
 function makeChain(startTime) {
-  const net = qstamp.NETWORKS.testnet;
+  const net = qstamp.NETWORKS.mainnet;
   const chain = { chainId: net.chainId, genesis: net.genesis, height: Math.max(1000, (startTime - net.genesisTime) * 5), time: startTime, txs: new Map(), events: new Map(), blocks: new Map(), next: null, reads: 0 };
   chain.block = (t) => {
     chain.height += 1;
